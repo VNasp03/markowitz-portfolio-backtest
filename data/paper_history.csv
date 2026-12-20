@@ -1,0 +1,4 @@
+Date,Strategy,Value_USD,Daily_PnL_USD,Daily_Return_pct,Total_Return_pct,Drawdown_pct,Rebalanced
+2026-12-18,"Max Sharpe (LW, 40%)",10000.0,0.0,0.0,0.0,0.0,True
+2026-12-18,"Risk Parity (ERC, LW)",10000.0,0.0,0.0,0.0,0.0,True
+2026-12-18,60/40 Benchmark,10000.0,0.0,0.0,0.0,0.0,True

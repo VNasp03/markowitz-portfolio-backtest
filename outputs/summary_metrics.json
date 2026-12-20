@@ -1,0 +1,268 @@
+{
+  "data_range": {
+    "start": "2016-01-04",
+    "end": "2026-12-18",
+    "trading_days": 2757
+  },
+  "oos_range": {
+    "start": "2018-01-04",
+    "end": "2026-12-18"
+  },
+  "shrinkage_diagnostics": {
+    "full_sample_delta": 0.0104,
+    "avg_rolling_delta": 0.0348,
+    "condition_number_sample": 27.08,
+    "condition_number_lw": 25.05
+  },
+  "full_sample_optimal_weights_pct": {
+    "max_sharpe_sample_60": {
+      "SPY": 54.59,
+      "VGK": 0.0,
+      "EEM": 0.0,
+      "IEF": 0.0,
+      "GLD": 45.41
+    },
+    "max_sharpe_lw_40": {
+      "SPY": 40.0,
+      "VGK": 1.13,
+      "EEM": 0.0,
+      "IEF": 18.87,
+      "GLD": 40.0
+    },
+    "min_vol_lw": {
+      "SPY": 22.1,
+      "VGK": 2.41,
+      "EEM": 0.0,
+      "IEF": 60.0,
+      "GLD": 15.49
+    },
+    "risk_parity_erc": {
+      "SPY": 12.87,
+      "VGK": 11.21,
+      "EEM": 9.94,
+      "IEF": 50.53,
+      "GLD": 15.45
+    }
+  },
+  "risk_contribution_pct": {
+    "60_40": {
+      "SPY": 96.81,
+      "VGK": 0.0,
+      "EEM": 0.0,
+      "IEF": 3.19,
+      "GLD": 0.0
+    },
+    "risk_parity_erc": {
+      "SPY": 20.0,
+      "VGK": 20.0,
+      "EEM": 20.0,
+      "IEF": 20.0,
+      "GLD": 20.0
+    }
+  },
+  "oos_metrics": {
+    "Max Sharpe (Sample, 60%)": {
+      "ending_value_10k": 22131.31,
+      "total_return_pct": 120.31,
+      "cagr_pct": 9.24,
+      "volatility_pct": 13.47,
+      "sharpe_ratio": 0.5,
+      "sortino_ratio": 0.64,
+      "max_drawdown_pct": -23.82,
+      "calmar_ratio": 0.39,
+      "var_95_daily_pct": -1.33,
+      "cvar_95_daily_pct": -2.06,
+      "worst_month_pct": -9.42,
+      "positive_months_pct": 63.9,
+      "avg_annual_turnover_pct": 40.9
+    },
+    "Max Sharpe (LW, 40%)": {
+      "ending_value_10k": 21429.68,
+      "total_return_pct": 113.29,
+      "cagr_pct": 8.85,
+      "volatility_pct": 12.39,
+      "sharpe_ratio": 0.51,
+      "sortino_ratio": 0.67,
+      "max_drawdown_pct": -20.84,
+      "calmar_ratio": 0.42,
+      "var_95_daily_pct": -1.28,
+      "cvar_95_daily_pct": -1.86,
+      "worst_month_pct": -8.16,
+      "positive_months_pct": 61.1,
+      "avg_annual_turnover_pct": 31.4
+    },
+    "Min Vol (Sample)": {
+      "ending_value_10k": 15690.09,
+      "total_return_pct": 56.67,
+      "cagr_pct": 5.15,
+      "volatility_pct": 7.29,
+      "sharpe_ratio": 0.32,
+      "sortino_ratio": 0.44,
+      "max_drawdown_pct": -17.74,
+      "calmar_ratio": 0.29,
+      "var_95_daily_pct": -0.74,
+      "cvar_95_daily_pct": -1.05,
+      "worst_month_pct": -5.53,
+      "positive_months_pct": 60.2,
+      "avg_annual_turnover_pct": 13.0
+    },
+    "Min Vol (LW)": {
+      "ending_value_10k": 15607.09,
+      "total_return_pct": 55.84,
+      "cagr_pct": 5.09,
+      "volatility_pct": 7.29,
+      "sharpe_ratio": 0.31,
+      "sortino_ratio": 0.43,
+      "max_drawdown_pct": -18.04,
+      "calmar_ratio": 0.28,
+      "var_95_daily_pct": -0.74,
+      "cvar_95_daily_pct": -1.05,
+      "worst_month_pct": -5.54,
+      "positive_months_pct": 60.2,
+      "avg_annual_turnover_pct": 13.1
+    },
+    "Risk Parity (ERC, LW)": {
+      "ending_value_10k": 17042.63,
+      "total_return_pct": 69.88,
+      "cagr_pct": 6.11,
+      "volatility_pct": 8.43,
+      "sharpe_ratio": 0.39,
+      "sortino_ratio": 0.54,
+      "max_drawdown_pct": -20.04,
+      "calmar_ratio": 0.3,
+      "var_95_daily_pct": -0.82,
+      "cvar_95_daily_pct": -1.23,
+      "worst_month_pct": -6.28,
+      "positive_months_pct": 56.5,
+      "avg_annual_turnover_pct": 8.7
+    },
+    "60/40 Benchmark": {
+      "ending_value_10k": 20788.71,
+      "total_return_pct": 107.4,
+      "cagr_pct": 8.51,
+      "volatility_pct": 11.14,
+      "sharpe_ratio": 0.52,
+      "sortino_ratio": 0.67,
+      "max_drawdown_pct": -21.38,
+      "calmar_ratio": 0.4,
+      "var_95_daily_pct": -1.07,
+      "cvar_95_daily_pct": -1.68,
+      "worst_month_pct": -7.47,
+      "positive_months_pct": 64.8,
+      "avg_annual_turnover_pct": 4.5
+    },
+    "Equal-Weight (1/N)": {
+      "ending_value_10k": 19586.47,
+      "total_return_pct": 94.87,
+      "cagr_pct": 7.75,
+      "volatility_pct": 12.3,
+      "sharpe_ratio": 0.43,
+      "sortino_ratio": 0.56,
+      "max_drawdown_pct": -23.0,
+      "calmar_ratio": 0.34,
+      "var_95_daily_pct": -1.17,
+      "cvar_95_daily_pct": -1.81,
+      "worst_month_pct": -7.72,
+      "positive_months_pct": 55.6,
+      "avg_annual_turnover_pct": 5.4
+    }
+  },
+  "crisis_stress_tests_pct": {
+    "Max Sharpe (Sample, 60%)": {
+      "COVID-19 (Feb\u2013Apr 2020)": 1.57,
+      "Rate Hikes (Jan\u2013Oct 2022)": -14.94,
+      "2023\u20132026 Expansion": 98.36
+    },
+    "Max Sharpe (LW, 40%)": {
+      "COVID-19 (Feb\u2013Apr 2020)": 0.18,
+      "Rate Hikes (Jan\u2013Oct 2022)": -14.85,
+      "2023\u20132026 Expansion": 85.99
+    },
+    "Risk Parity (ERC, LW)": {
+      "COVID-19 (Feb\u2013Apr 2020)": -0.16,
+      "Rate Hikes (Jan\u2013Oct 2022)": -17.69,
+      "2023\u20132026 Expansion": 55.26
+    },
+    "Min Vol (LW)": {
+      "COVID-19 (Feb\u2013Apr 2020)": 1.27,
+      "Rate Hikes (Jan\u2013Oct 2022)": -16.08,
+      "2023\u20132026 Expansion": 37.67
+    },
+    "60/40 Benchmark": {
+      "COVID-19 (Feb\u2013Apr 2020)": -5.04,
+      "Rate Hikes (Jan\u2013Oct 2022)": -17.23,
+      "2023\u20132026 Expansion": 58.68
+    },
+    "Equal-Weight (1/N)": {
+      "COVID-19 (Feb\u2013Apr 2020)": -7.36,
+      "Rate Hikes (Jan\u2013Oct 2022)": -19.89,
+      "2023\u20132026 Expansion": 67.21
+    }
+  },
+  "sensitivity_sharpe": {
+    "lookbacks": [
+      "1Y (252d)",
+      "2Y (504d)",
+      "3Y (756d)",
+      "4Y (1008d)"
+    ],
+    "tx_costs": [
+      "0 bps",
+      "5 bps",
+      "10 bps",
+      "25 bps"
+    ],
+    "max_sharpe_lw_40": [
+      [
+        0.49,
+        0.49,
+        0.49,
+        0.48
+      ],
+      [
+        0.51,
+        0.51,
+        0.51,
+        0.5
+      ],
+      [
+        0.72,
+        0.72,
+        0.72,
+        0.72
+      ],
+      [
+        0.64,
+        0.64,
+        0.64,
+        0.64
+      ]
+    ],
+    "risk_parity_erc": [
+      [
+        0.47,
+        0.47,
+        0.46,
+        0.46
+      ],
+      [
+        0.39,
+        0.39,
+        0.39,
+        0.39
+      ],
+      [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.33,
+        0.33,
+        0.33,
+        0.33
+      ]
+    ]
+  }
+}

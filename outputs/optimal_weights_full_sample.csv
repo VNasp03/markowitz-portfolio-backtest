@@ -1,0 +1,6 @@
+ETF,Asset_Class,Ann_Return_pct,Ann_Vol_pct,Max_Sharpe_Sample_60_pct,Max_Sharpe_LW_40_pct,Min_Vol_LW_pct,Risk_Parity_ERC_pct
+SPY,US Equities (SPY),14.97,17.84,54.59,40.0,22.1,12.87
+VGK,Europe Equities (VGK),9.73,18.82,0.0,1.13,2.41,11.21
+EEM,EM Equities (EEM),9.97,21.31,0.0,0.0,0.0,9.94
+IEF,US Treasuries 7-10Y (IEF),1.19,6.54,0.0,18.87,60.0,50.53
+GLD,Gold (GLD),12.17,16.74,45.41,40.0,15.49,15.45
