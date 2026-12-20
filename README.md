@@ -76,6 +76,23 @@ A reproducible, **zero-look-ahead** quantitative portfolio construction and walk
 
 ---
 
+## Companion Study — Systematic Stock Momentum (`The Knight`, 2022–2026)
+
+As a **separate companion experiment** — using an active, rules-based equity momentum & volatility-sizing engine across **150 global single stocks** (`50` FR/EU, `50` US, `50` Asia) in **EUR** — see [**`VNasp03/the-knight-paper-trader`**](https://github.com/VNasp03/the-knight-paper-trader) ([Live Paper-Trading Dashboard](https://vnasp03.github.io/the-knight-paper-trader/)).
+
+![The Knight — 4Y Systematic Backtest (2022–2026, EUR)](outputs/07_the_knight_4y_backtest.png)
+
+| Strategy (`2022-12-20` → `2026-12-18`, `€10,000` init., `5 bps`) | Final Value (`€`) | Total Return | CAGR | Vol | Sharpe | Max DD | Calmar | Trades | Fees (`€`) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **The Knight — Let Winners Run** *(live rule)* | **€24,349** | **+143.49%** | **25.06%** | 18.98% | **1.12** | -24.46% | **1.02** | 141 | €51.21 |
+| **The Knight — RSI > 72 Trim** *(ablation)* | €19,191 | +91.91% | 17.80% | 15.88% | 0.92 | -21.92% | 0.81 | 548 | €129.17 |
+| **SPY Buy & Hold (EUR)** | €19,888 | +98.88% | 18.86% | 17.10% | 0.92 | -23.81% | 0.79 | 1 | €5.00 |
+| **60/40 `SPY/IEF` (EUR)** | €16,209 | +62.09% | 12.90% | **12.80%** | 0.78 | **-19.37%** | 0.67 | 1 | €5.00 |
+
+> **Methodological Note (No Apples-to-Oranges Mixing):** These numbers are intentionally **kept separate** from the `2018–2026` USD 5-ETF Markowitz backtest above because they differ in **time window** (`4Y` bull-tilted cycle vs `9Y` incl. 2018/2020/2022), **base currency** (`EUR` vs `USD`), and **asset universe** (`150` single stocks vs `5` ETFs). Moreover, single-stock historical simulations carry **survivorship bias** (today's 2026 universe excludes historical delistings/bankruptcies) — which is why *The Knight* now runs forward in real time via automated virtual paper trading.
+
+---
+
 ## Interactive Apps
 - **Live Browser Simulator (zero install):** Open **[vnasp03.github.io/markowitz-portfolio-backtest](https://vnasp03.github.io/markowitz-portfolio-backtest/)** to play with real weekly ETF returns, sliders, presets, Euler risk bars, and the efficient frontier.
 - **Streamlit App:**
@@ -121,6 +138,7 @@ markowitz-portfolio-backtest/
 │   ├── 04_correlation_and_weights.png
 │   ├── 05_risk_contribution.png
 │   ├── 06_sensitivity_and_crises.png
+│   ├── 07_the_knight_4y_backtest.png   # Companion study (separate EUR/4Y universe)
 │   ├── optimal_weights_full_sample.csv
 │   ├── summary_metrics.csv / .json
 │   ├── crisis_stress_tests.csv
