@@ -154,6 +154,84 @@
       </div>
     </div>
 
+    <!-- Companion Study: The Knight -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-[var(--border)] pb-3">
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-base font-bold">Companion Study — The Knight (4Y Backtest, 2022–2026)</h2>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">Separate EUR · 150 Stocks</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+            Active momentum &amp; volatility-sizing engine (<code class="font-mono">5 bps</code> costs, zero look-ahead) vs EUR benchmarks.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://vnasp03.github.io/the-knight-paper-trader/" target="_blank" rel="noopener"
+            class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90">
+            Open Live Bot Dashboard ↗
+          </a>
+          <a href="https://github.com/VNasp03/the-knight-paper-trader" target="_blank" rel="noopener"
+            class="text-xs font-medium px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--background)]">
+            GitHub Repo ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <div class="lg:col-span-7">
+          <img src="the_knight_4y_backtest.png" alt="The Knight 4Y Systematic Backtest (2022–2026, EUR)"
+            class="w-full rounded-lg border border-[var(--border)]" />
+        </div>
+        <div class="lg:col-span-5 space-y-3 overflow-x-auto">
+          <table class="w-full text-xs font-mono tabular-nums">
+            <thead>
+              <tr class="text-[var(--muted-foreground)] border-b border-[var(--border)]">
+                <th class="text-left pb-2 font-medium">Strategy (€10k)</th>
+                <th class="text-right pb-2 font-medium">Final</th>
+                <th class="text-right pb-2 font-medium">Return</th>
+                <th class="text-right pb-2 font-medium">Sharpe</th>
+                <th class="text-right pb-2 font-medium">Max DD</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr class="text-[var(--success)] font-semibold">
+                <td class="py-2 pr-2 font-sans">The Knight (Let Winners Run)</td>
+                <td class="text-right py-2">€24,349</td>
+                <td class="text-right py-2">+143.5%</td>
+                <td class="text-right py-2">1.12</td>
+                <td class="text-right py-2">-24.5%</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-2 font-sans">The Knight (RSI &gt; 72 Trim)</td>
+                <td class="text-right py-2">€19,191</td>
+                <td class="text-right py-2">+91.9%</td>
+                <td class="text-right py-2">0.92</td>
+                <td class="text-right py-2">-21.9%</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-2 font-sans text-[var(--muted-foreground)]">SPY Buy &amp; Hold (EUR)</td>
+                <td class="text-right py-2">€19,888</td>
+                <td class="text-right py-2">+98.9%</td>
+                <td class="text-right py-2">0.92</td>
+                <td class="text-right py-2">-23.8%</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-2 font-sans text-[var(--muted-foreground)]">60/40 SPY/IEF (EUR)</td>
+                <td class="text-right py-2">€16,209</td>
+                <td class="text-right py-2">+62.1%</td>
+                <td class="text-right py-2">0.78</td>
+                <td class="text-right py-2">-19.4%</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3 text-[11px] leading-relaxed text-[var(--muted-foreground)]">
+            <strong class="text-[var(--foreground)]">Methodological note:</strong> Intentionally separated from the 2016–2026 USD 5-ETF simulator above (different window, currency, and universe). Historical single-stock backtests carry <em>survivorship bias</em>; The Knight now runs forward live via automated virtual paper trading (zero real money).
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="text-xs text-[var(--muted-foreground)] border-t border-[var(--border)] pt-3 flex flex-wrap justify-between gap-2">
       <span>Educational quantitative lab — historical performance does not guarantee future results.</span>
       <span>Built by Martin Apard · Mines Saint-Étienne &amp; emlyon business school</span>
